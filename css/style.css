@@ -45,21 +45,13 @@
 .power:active {
     background-color: rgba(0, 0, 0, 0.2);
 }
+
 .desktop {
+    width: min(100%, 133.333vh);
+    aspect-ratio: 4 / 3;
     background-image: url("../images/desktop/wallpaper.png");
 }
-.taskbar {
-    background-color: #245edb;
-}
 
-.start-button {
-    background-color: #389738;
-    border-radius: 0 12px 12px 0;
-}
-
-.system-tray {
-    background-color: #1290e8;
-}
 .taskbar {
     background: linear-gradient(#5b9aff, #245edb, #1948b8);
     border-top: 2px solid #7db7ff;
@@ -68,7 +60,7 @@
 
 .start-button {
     background: linear-gradient(#68c568, #389738, #207520);
-      border-top: 2px solid #a5e58b;
+    border-top: 2px solid #a5e58b;
     border-bottom: 2px solid #185c18;
     border-radius: 0 6px 6px 0;
     box-shadow: 2px 0 4px #153b86;
