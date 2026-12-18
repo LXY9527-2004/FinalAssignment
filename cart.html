@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Review your shopping cart and proceed to checkout.">
+
+        <title>Valmart - Shopping Cart</title>
+
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/shop.css">
+    </head>
+
+    <body class="bg-black h-screen flex items-center justify-center">
+
+        <!-- Desktop -->
+        <div class="desktop relative overflow-hidden">
+
+            <!-- Browser -->
+            <div class="browser bg-white h-full flex flex-col">
+
+                <!-- Browser Title -->
+                <div class="window-title flex justify-between items-center px-2">
+                    <p>Valmart - Microsoft Internet Explorer</p>
+                    <a href="desktop.html" class="close-button">X</a>
+                </div>
+
+                <!-- Address Bar -->
+                <div class="address-bar flex items-center gap-2 p-1">
+                    <a href="shop.html">Back</a>
+                    <p>Address</p>
+                    <div class="bg-white border px-2 flex-1">
+                        http://www.valmart.com/cart
+                    </div>
+                </div>
+
+                <!-- Website -->
+                <div class="website overflow-auto flex-1">
+
+                    <!-- Header -->
+                    <header class="shop-header flex justify-between items-center px-6 py-4">
+
+                        <div>
+                            <h1 class="text-4xl font-bold italic">Valmart<span class="text-yellow-400">✳</span></h1>
+                            <p class="text-xs">Save more. Live better.</p>
+                        </div>
+
+                        <a href="cart.html" class="cart-button px-4 py-2 font-bold">
+                            Shopping Cart (<span id="cartCount">1</span>)
+                        </a>
+
+                    </header>
+
+                   
+                    <!-- Shopping Cart -->
+                    <main class="p-6">
+
+                        <h2 class="text-2xl font-bold text-blue-900 mb-4">
+                            Your Shopping Cart
+                        </h2>
+
+                        <!-- Toaster -->
+                        <div id="toaster" class="cart-item hidden items-center gap-4 p-4">
+
+                            <img src="images/products/toaster.png" alt="Toaster">
+
+                            <div class="flex-1">
+                                <h3 class="font-bold">2-Slice Toaster</h3>
+                                <p>Quantity: 1</p>
+                                <p class="text-green-700">In Stock</p>
+                                <button onclick="removeToaster()" class="text-blue-700 underline cursor-pointer">Remove</button>
+                            </div>
+
+                            <p class="price">$14.99</p>
+
+                        </div>
+
+                        <!-- Unknown Item -->
+                        <div class="cart-item flex items-center gap-4 p-4">
+
+                            <img src="images/products/unknown.png" alt="Unknown Item">
+
+                            <div class="flex-1">
+                                <h3 class="font-bold">Item #000000</h3>
+                                <p>Quantity: 1</p>
+
+                                <button onclick="removeItem()" class="text-blue-700 underline cursor-pointer">
+                                     Remove
+                                </button>
+                            </div>
+
+                            <p class="price">$0.00</p>
+
+                        </div>
+
+                        <!-- Total -->
+                        <div class="text-right mt-6">
+
+                            <p>Shipping: FREE</p>
+
+                            <p class="text-xl font-bold my-3">
+                                Total: $<span id="total">0.00</span>
+                            </p>
+
+                            <a href="ending.html" class="cart-button inline-block px-6 py-2">
+                                Proceed to Checkout
+                            </a>
+
+                        </div>
+
+                    </main>
+
+                            
+
+                    <!-- Footer -->
+                     <footer class="bg-gray-100 border-t border-gray-300 p-4 text-center text-xs text-gray-600">
+
+                        <p>© 2008 Valmart Stores, Inc. All Rights Reserved.</p>
+
+                        <p class="mt-2">
+                            Customer Service | Privacy Policy | Terms of Use
+                        </p>
+
+                    </footer>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <script src="js/script.js"></script>
+        <script src="js/shop.js"></script>
+
+    </body>
+
+</html>

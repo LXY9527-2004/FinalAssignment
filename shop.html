@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Shop for everyday household products at Valmart.">
+
+        <title>Valmart - Home</title>
+
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/shop.css">
+    </head>
+
+    <body class="bg-black h-screen flex items-center justify-center">
+
+        <!-- Desktop -->
+        <div class="desktop relative overflow-hidden">
+
+            <!-- Browser -->
+            <div class="browser bg-white h-full flex flex-col">
+
+                <!-- Browser Title -->
+                <div class="window-title flex justify-between items-center px-2">
+                    <p>Valmart - Microsoft Internet Explorer</p>
+                    <a href="desktop.html" class="close-button">X</a>
+                </div>
+
+                <!-- Address Bar -->
+                <div class="address-bar flex items-center gap-2 p-1">
+                    <a href="desktop.html">Back</a>
+                    <p>Address</p>
+                    <div class="bg-white border px-2 flex-1">
+                        http://www.valmart.com
+                    </div>
+                </div>
+
+                <!-- Website -->
+                <div class="website overflow-auto flex-1">
+
+                    <!-- Header -->
+                    <header class="shop-header flex justify-between items-center px-6 py-4">
+
+                        <div>
+                            <h1 class="text-4xl font-bold italic">Valmart<span class="text-yellow-400">✳</span></h1>
+                            <p class="text-xs">Save more. Live better.</p>
+                        </div>
+
+                        <a href="cart.html" class="cart-button px-4 py-2 font-bold">
+                            Shopping Cart (<span id="cartCount">1</span>)
+                        </a>
+
+                    </header>
+
+                    <!-- Navigation -->
+                     <nav class="shop-nav flex flex-wrap gap-6 px-6 py-2 font-bold">
+
+                        <a href="shop.html">Home</a>
+                        <a href="#products">Departments</a>
+                        <a href="#products">Weekly Deals</a>
+                        <a href="#products">Clearance</a>
+
+                    </nav>
+
+                    <!-- Hero Banner -->
+                     <div class="hero-banner m-4 p-6">
+
+                        <p class="text-red-600 font-bold text-lg">
+                            THIS WEEK ONLY!
+                        </p>
+
+                        <h2 class="text-4xl font-bold">
+                            Kitchen Essentials
+                        </h2>
+
+                        <p class="text-xl mt-2">
+                            Save up to 40% on selected appliances.
+                        </p>
+
+                        <a href="#products" class="shop-button inline-block mt-4 px-5 py-2">
+                            Shop Now »
+                        </a>
+
+                    </div>
+
+                    <!-- Main Content -->
+                    <main class="flex gap-4 mx-4 mb-6" id="products">
+
+                        <!-- Sidebar -->
+                        <aside class="sidebar hidden md:block w-44">
+
+                            <h3 class="p-2 font-bold">Departments</h3>
+
+                            <div class="flex flex-col p-3 gap-3">
+                                <p>Kitchen & Dining</p>
+                                <p>Home Appliances</p>
+                                <p>Electronics</p>
+                                <p>Furniture</p>
+                                <p>Home Decor</p>
+                                <p>Office Supplies</p>
+                                <p>Clothing</p>
+                                <p>Sports & Outdoors</p>
+                            </div>
+
+                        </aside>
+
+                        <!-- Products -->
+                        <section class="flex-1">
+
+                            <h2 class="text-xl font-bold text-blue-900 mb-3">
+                                Featured Products
+                            </h2>
+
+                            <div class="grid grid-cols-2 gap-3">
+
+                                <!-- Product 1 -->
+                                <div class="product-card">
+
+                                    <img src="images/products/toaster.png" alt="Toaster">
+
+                                    <h3>2-Slice Toaster</h3>
+                                    <p class="price">$14.99</p>
+
+                                    <button onclick="addToCart()" class="shop-button px-4 py-2 cursor-pointer">Add to Cart</button>
+
+                                </div>
+
+                                <!-- Product 2 -->
+                                <div class="product-card">
+
+                                    <img src="images/products/kettle.png" alt="Electric Kettle">
+
+                                    <h3>Electric Kettle</h3>
+                                    <p class="price">$19.99</p>
+
+                                    <p class="sold-out">Sold Out</p>
+                                        
+
+                                </div>
+
+                                <!-- Product 3 -->
+                                <div class="product-card">
+
+                                    <img src="images/products/blender.png" alt="Blender">
+
+                                    <h3>Countertop Blender</h3>
+                                    <p class="price">$29.99</p>
+
+                                    <p class="sold-out">Sold Out</p>
+
+                                </div>
+
+                                <!-- Product 4 -->
+                                <div class="product-card">
+
+                                    <img src="images/products/microwave.png" alt="Microwave Oven">
+
+                                    <h3>Microwave Oven</h3>
+                                    <p class="price">$89.99</p>
+
+                                    <p class="sold-out">Sold Out</p>
+                                    
+                                </div>
+
+                                <!-- Product 5 -->
+
+                                <!-- Product 6 -->
+
+                            </div>
+
+                        </section>
+
+                    </main>
+
+                    <!-- Footer -->
+                     <footer class="bg-gray-100 border-t border-gray-300 p-4 text-center text-xs text-gray-600">
+
+                        <p>© 2008 Valmart Stores, Inc. All Rights Reserved.</p>
+
+                        <p class="mt-2">
+                            Customer Service | Privacy Policy | Terms of Use
+                        </p>
+
+                    </footer>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <script src="js/shop.js"></script>
+    </body>
+
+</html>

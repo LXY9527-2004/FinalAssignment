@@ -17,17 +17,83 @@
         <div class="desktop relative bg-cover bg-center">
 
             <!-- Desktop Icons -->
-            <div class="desktop-icons flex flex-col gap-5 p-4">
+            <div class="desktop-icons flex flex-col gap-4 p-4">
 
                 <div class="desktop-icon">
-                    <img src="https://cdn.jsdelivr.net/gh/softwarehistorysociety/XPIcons@main/XP/MyComputer.png">
+                    <img src="https://cdn.jsdelivr.net/gh/softwarehistorysociety/XPIcons@main/XP/MyComputer.png" alt="">
                     <p>My Computer</p>
+                </div>
+
+                <div class="desktop-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/softwarehistorysociety/XPIcons@main/XP/MyDocuments.png" alt="">
+                    <p>My Documents</p>
+                </div>
+
+                <div class="desktop-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/softwarehistorysociety/XPIcons@main/XP/RecycleBin%28empty%29.png" alt="">
+                    <p>Recycle Bin</p>
+                </div>
+
+                <div class="desktop-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/softwarehistorysociety/XPIcons@main/XP/InternetExplorer6.png" alt="">
+                    <p>Internet Explorer</p>
+                </div>
+
+                <a href="#messenger" class="desktop-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/softwarehistorysociety/XPIcons@main/XP/MSNMessenger.png" alt="">
+                    <p>MSN Messenger</p>
+                </a>
+
+                <div class="desktop-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/softwarehistorysociety/XPIcons@main/XP/FolderClosed.png" alt="">
+                    <p>New Folder</p>
+                </div>
+
+                <div class="desktop-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/softwarehistorysociety/XPIcons@main/XP/GenericTextDocument.png" alt="">
+                    <p>homework.txt</p>
                 </div>
 
             </div>
 
             <!-- Messenger -->
-            <div class="messenger">
+            <div id="messenger" class="messenger absolute">
+
+                <!-- Title Bar -->
+                <div class="window-title flex justify-between items-center px-2">
+                    <p>Mom - MSN Messenger</p>
+                    <a href="#" class="close-button">X</a>
+                </div>
+
+                <!-- Contact -->
+                <div class="flex items-center gap-3 p-3">
+                    <img class="w-10" src="https://cdn.jsdelivr.net/gh/softwarehistorysociety/XPIcons@main/XP/MSNMessenger.png" alt="">
+                    <div>
+                        <p class="font-bold">Mom</p>
+                        <p class="text-green-700 text-xs">Online</p>
+                    </div>
+                </div>
+
+                <!-- Chat -->
+                <div class="chat-box bg-white m-3 p-3">
+
+                    <p class="text-blue-700">You say:</p>
+                    <p class="mb-3">Mom, the toaster stopped working this morning.</p>
+
+                    <p class="text-red-700">Mom says:</p>
+                    <p class="mb-3">Again? I thought we just fixed it.</p>
+
+                    <p class="text-blue-700">You say:</p>
+                    <p class="mb-3">Should I get a new one?</p>
+
+                    <p class="text-red-700">Mom says:</p>
+                    <p>Yeah, just get the cheapest one you can find.</p>
+
+                    <a href="shop.html" class="text-blue-700 underline">
+                        www.valmart.com
+                    </a>
+
+                </div>
 
             </div>
 

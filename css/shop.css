@@ -1,0 +1,47 @@
+.shop-header {
+    background: linear-gradient(#1769b3, #004382);
+    color: white;
+}
+
+.cart-button {
+    background: linear-gradient(#ffe578, #ffb921);
+    color: #003b73;
+    border: 1px solid #e99a00;
+    border-radius: 4px;
+}
+
+.shop-nav {
+    background-color: #e6edf5;
+    color: #004382;
+    border-bottom: 1px solid #a7bcd3;
+}
+
+.shop-nav a:hover {
+    text-decoration: underline;
+}
+
+.hero-banner {
+    background: linear-gradient(to right, #e1efff, #f5f9ff);
+    border: 1px solid #a7bcd3;
+    color: #004382;
+}
+
+.shop-button {
+    background-color: #005da8;
+    color: white;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+.shop-button:hover {
+    background-color: #003b73;
+}
+.cart-item {
+    border-bottom: 1px solid #cccccc;
+}
+
+.cart-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
