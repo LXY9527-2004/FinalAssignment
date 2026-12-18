@@ -1,4 +1,6 @@
 .scene {
+    width: min(100%, 177.68vh);
+    aspect-ratio: 1672 / 941;
     background-image: url("../images/computer/scene.png");
 }
 
@@ -9,19 +11,23 @@
 }
 
 .game-title h1 {
-    letter-spacing: 12px;
+    font-size: min(6vw, 10vh, 60px);
+    letter-spacing: min(1.2vw, 2vh, 12px);
 }
 
 .game-title p {
-    letter-spacing: 3px;
+    font-size: min(2.5vw, 4vh, 16px);
+    letter-spacing: min(0.4vw, 3px);
 }
 
 .power {
     position: absolute;
     left: 75.7%;
     top: 51.8%;
-    width: 62px;
-    height: 68px;
+    width: 3.8%;
+    height: 7%;
+    min-width: 44px;
+    min-height: 44px;
     border-radius: 50%;
     transform: translate(-50%, -50%);
 
@@ -31,8 +37,9 @@
 
 .power-hint {
     position: absolute;
-    left: 74px;
-    top: 26px;
+    left: 120%;
+    top: 50%;
+    transform: translateY(-50%);
     letter-spacing: 3px;
     visibility: hidden;
 }
@@ -40,6 +47,21 @@
 .power:hover .power-hint,
 .power:focus .power-hint {
     visibility: visible;
+}
+
+@media (max-width: 960px), (max-height: 540px), (hover: none) {
+    .power-hint {
+        left: 50%;
+        top: 110%;
+        transform: translateX(-50%);
+        visibility: visible;
+        letter-spacing: 1px;
+        text-shadow: 1px 1px 3px black;
+    }
+
+    .power-hint span:first-child {
+        display: none;
+    }
 }
 
 .power:active {
